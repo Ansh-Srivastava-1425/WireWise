@@ -12,8 +12,8 @@ A robot wiring checker that reports faults in text that people and AI can unders
 ## Run (Python 3, no extra packages)
 From this folder:
 
-    python -m wirewise
-    python -m unittest
+    python3 -m wirewise
+    python3 -m unittest
 
 ## Folders
 | Folder | Contents |
